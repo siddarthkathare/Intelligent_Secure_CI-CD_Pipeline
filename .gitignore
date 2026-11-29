@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+trivy-report.json
+trivy-report-post.json
+ai-security-report.json
+*.tmp
